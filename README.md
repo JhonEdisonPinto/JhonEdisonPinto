@@ -26,6 +26,9 @@
 
 <div align="center">
 
+  <a href="https://portfolio-ten-kappa-2xyqi4v7if.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-B794FF?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/jhon-edison-pinto-b16330394/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" />
   </a>
